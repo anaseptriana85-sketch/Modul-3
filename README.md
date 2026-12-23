@@ -1,7 +1,7 @@
 # Modul-3 : Teori Graf dan Algoritma Graf
--Nama: Septriana Ramadhani
--Nim: 260306041
--Prodi: Teknologi Informasi
+- Nama: Septriana Ramadhani
+- Nim: 260306041
+- Prodi: Teknologi Informasi
 - Kelas: 1B
 
 - # Maksud dan Tujuan Repository
