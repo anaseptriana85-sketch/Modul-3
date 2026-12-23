@@ -10,4 +10,4 @@
 2. Menemukan Rute Terpendek Berurutan:Menerapkan Algoritma Dijkstra secara berantai untuk menghitung jalur tercepat dari satu titik singgah ke titik singgah berikutnya hingga kembali ke titik awal.
 3. Menyediakan Kode Siap Pakai:Memberikan arsip kode sumber yang bersih, terstruktur, dan mudah dimodifikasi untuk eksperimen jalur dengan jarak atau waktu tempuh yang berbeda.
 # Studi Kasus
-- Perjalanan dimulai dari Rumah, singgah ke Kampus untuk kuliah, lanjut ke Fotokopi untuk mencetak tugas, dan berakhir kembali ke Rumah.
+- Perjalanan dimulai dari Kos, singgah ke Kampus untuk kuliah, lanjut ke Fotokopi untuk mencetak tugas, dan berakhir kembali ke Kos.
